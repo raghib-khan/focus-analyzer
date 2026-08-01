@@ -1,0 +1,11 @@
+{
+  "distracting_sites": [
+    "youtube.com",
+    "instagram.com",
+    "netflix.com",
+    "facebook.com",
+    "tiktok.com"
+  ],
+  "distraction_alert_seconds": 30,
+  "productive_keywords": []
+}
